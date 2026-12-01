@@ -4331,6 +4331,33 @@
         }
       ],
       "lastTapAt": 0
+    },
+    "mx3wvqm7hwq84x07jo": {
+      "balance": 1750,
+      "todayDate": "2026-12-01",
+      "todayEarnings": 1750,
+      "tapPoints": 0,
+      "tapCount": 0,
+      "tapDailyPoints": 0,
+      "tapDailyEarnings": 0,
+      "videoEarnings": 1750,
+      "claimedVideos": [
+        "seyi-vibes"
+      ],
+      "processedEvents": [
+        "5fb2e646-d468-4e94-88a1-cc73b002ecee"
+      ],
+      "history": [
+        {
+          "id": "5fb2e646-d468-4e94-88a1-cc73b002ecee",
+          "title": "Video Rewards",
+          "subtitle": "Seyi Vibes",
+          "amount": 1750,
+          "date": "2026-12-01T06:26:26.350Z",
+          "currency": "NGN"
+        }
+      ],
+      "lastTapAt": 0
     }
   }
 }
