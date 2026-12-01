@@ -3756,16 +3756,17 @@
       "lastTapAt": 0
     },
     "mx3x1vsj8dco1lqrwd": {
-      "balance": 4750,
+      "balance": 6500,
       "todayDate": "2026-12-01",
-      "todayEarnings": 4750,
+      "todayEarnings": 6500,
       "tapPoints": 10500,
       "tapCount": 30,
       "tapDailyPoints": 10500,
       "tapDailyEarnings": 3000,
-      "videoEarnings": 1750,
+      "videoEarnings": 3500,
       "claimedVideos": [
-        "bigger-escapes"
+        "bigger-escapes",
+        "bigger-fun"
       ],
       "processedEvents": [
         "5e76aaf2-5e7f-470c-912c-b8de37a84fb7",
@@ -3798,9 +3799,18 @@
         "6c487bfc-9d8c-4db4-9b49-bffb2b2fa1c9",
         "f18833e1-0638-462e-857a-1da63f1758de",
         "904d1d0b-8500-4abd-b06e-a7847c27e5e2",
-        "e317573b-347d-46f3-bf73-f3c87055835c"
+        "e317573b-347d-46f3-bf73-f3c87055835c",
+        "026ea6c9-ed3d-45c3-9e6a-18a2eda27203"
       ],
       "history": [
+        {
+          "id": "026ea6c9-ed3d-45c3-9e6a-18a2eda27203",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Fun",
+          "amount": 1750,
+          "date": "2026-12-01T02:51:01.810Z",
+          "currency": "NGN"
+        },
         {
           "id": "e317573b-347d-46f3-bf73-f3c87055835c",
           "title": "Tap Rewards",
