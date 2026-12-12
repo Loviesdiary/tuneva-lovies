@@ -59727,15 +59727,17 @@
       "lastTapAt": 0
     },
     "mxk3hshiqrkdneev18": {
-      "balance": 3000,
+      "balance": 4750,
       "todayDate": "2026-12-12",
-      "todayEarnings": 3000,
+      "todayEarnings": 4750,
       "tapPoints": 10500,
       "tapCount": 30,
       "tapDailyPoints": 10500,
       "tapDailyEarnings": 3000,
-      "videoEarnings": 0,
-      "claimedVideos": [],
+      "videoEarnings": 1750,
+      "claimedVideos": [
+        "seyi-vibes"
+      ],
       "processedEvents": [
         "1190d851-0bbd-49da-89a5-2af564ea1004",
         "3175c5f7-78a8-47d9-9371-c55a8512db79",
@@ -59766,9 +59768,18 @@
         "75bcd6b8-bd19-4e05-bf9d-385888b4d8d5",
         "e871d9a5-a26c-4cb7-94ad-6f01b313cb9a",
         "20fe9535-0c63-4f09-a47b-cee9a06b8f6f",
-        "ef819814-5f1b-48db-938e-e3f3e7cc7db8"
+        "ef819814-5f1b-48db-938e-e3f3e7cc7db8",
+        "1e6f4636-5a7c-42fc-9a5b-6389dd383963"
       ],
       "history": [
+        {
+          "id": "1e6f4636-5a7c-42fc-9a5b-6389dd383963",
+          "title": "Video Rewards",
+          "subtitle": "Seyi Vibes",
+          "amount": 1750,
+          "date": "2026-12-12T08:20:50.878Z",
+          "currency": "NGN"
+        },
         {
           "id": "ef819814-5f1b-48db-938e-e3f3e7cc7db8",
           "title": "Tap Rewards",
