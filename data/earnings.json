@@ -93800,21 +93800,58 @@
       "lastTapAt": 0
     },
     "mxr6upxjoczkw74jfd": {
-      "balance": 1750,
+      "balance": 3800,
       "todayDate": "2026-12-17",
-      "todayEarnings": 1750,
-      "tapPoints": 0,
-      "tapCount": 0,
-      "tapDailyPoints": 0,
-      "tapDailyEarnings": 0,
-      "videoEarnings": 1750,
+      "todayEarnings": 3800,
+      "tapPoints": 1050,
+      "tapCount": 3,
+      "tapDailyPoints": 1050,
+      "tapDailyEarnings": 300,
+      "videoEarnings": 3500,
       "claimedVideos": [
-        "seyi-vibes"
+        "seyi-vibes",
+        "bigger-fun"
       ],
       "processedEvents": [
-        "fcdae9ab-1964-4410-b609-aa6da2b06343"
+        "fcdae9ab-1964-4410-b609-aa6da2b06343",
+        "0932ec77-1e62-4117-9c47-1292baf37583",
+        "3b7b309f-92ee-4f35-913e-442ce53e7a68",
+        "4a8ca63e-3565-474f-b5b7-0954b6a79b56",
+        "81e1bdd1-3f41-42da-8001-8fd3ab4876a6"
       ],
       "history": [
+        {
+          "id": "81e1bdd1-3f41-42da-8001-8fd3ab4876a6",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-17T20:16:32.072Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "4a8ca63e-3565-474f-b5b7-0954b6a79b56",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-17T20:16:32.072Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "3b7b309f-92ee-4f35-913e-442ce53e7a68",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-17T20:16:32.072Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "0932ec77-1e62-4117-9c47-1292baf37583",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Fun",
+          "amount": 1750,
+          "date": "2026-12-17T20:16:32.072Z",
+          "currency": "NGN"
+        },
         {
           "id": "fcdae9ab-1964-4410-b609-aa6da2b06343",
           "title": "Video Rewards",
