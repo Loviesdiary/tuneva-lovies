@@ -100587,6 +100587,40 @@
         }
       ],
       "lastTapAt": 0
+    },
+    "mxsq9h0f2jaqa1yyci": {
+      "balance": 200,
+      "todayDate": "2026-12-19",
+      "todayEarnings": 200,
+      "tapPoints": 700,
+      "tapCount": 2,
+      "tapDailyPoints": 700,
+      "tapDailyEarnings": 200,
+      "videoEarnings": 0,
+      "claimedVideos": [],
+      "processedEvents": [
+        "7f55d0e4-90b7-4c81-8e30-07314ecd5c2f",
+        "bc736d5c-fbef-4bbf-8eb5-b2b1c4ebbc4f"
+      ],
+      "history": [
+        {
+          "id": "bc736d5c-fbef-4bbf-8eb5-b2b1c4ebbc4f",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-19T02:14:09.509Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "7f55d0e4-90b7-4c81-8e30-07314ecd5c2f",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-19T02:14:09.509Z",
+          "currency": "NGN"
+        }
+      ],
+      "lastTapAt": 0
     }
   }
 }
