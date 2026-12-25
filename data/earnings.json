@@ -126939,13 +126939,13 @@
       "lastTapAt": 0
     },
     "mxr6ylu0p69dkxq1bk": {
-      "balance": 33500,
+      "balance": 33900,
       "todayDate": "2026-12-25",
-      "todayEarnings": 2500,
-      "tapPoints": 92750,
-      "tapCount": 265,
-      "tapDailyPoints": 8750,
-      "tapDailyEarnings": 2500,
+      "todayEarnings": 2900,
+      "tapPoints": 94150,
+      "tapCount": 269,
+      "tapDailyPoints": 10150,
+      "tapDailyEarnings": 2900,
       "videoEarnings": 7000,
       "claimedVideos": [
         "seyi-vibes",
@@ -127222,9 +127222,45 @@
         "01c79eea-acf1-4023-b823-82a024e3ddab",
         "98781d26-884c-4083-8e26-33d2092a3d58",
         "ddd3e531-47d7-4355-a580-5252b9a7c66e",
-        "d6c9060c-6e6f-4883-b656-bac82923382b"
+        "d6c9060c-6e6f-4883-b656-bac82923382b",
+        "43dc5e84-5a63-4638-ae4a-8483f9b42fe7",
+        "4998d09f-3889-43e9-86c4-98bb94d11cb6",
+        "7157bd59-a58e-4a55-9ff0-633cc5788bc3",
+        "2fd75c64-d2e9-49f5-9a04-34042789abbc"
       ],
       "history": [
+        {
+          "id": "2fd75c64-d2e9-49f5-9a04-34042789abbc",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-25T12:58:14.338Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "7157bd59-a58e-4a55-9ff0-633cc5788bc3",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-25T12:58:14.338Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "4998d09f-3889-43e9-86c4-98bb94d11cb6",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-25T12:58:14.338Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "43dc5e84-5a63-4638-ae4a-8483f9b42fe7",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-25T12:58:14.338Z",
+          "currency": "NGN"
+        },
         {
           "id": "d6c9060c-6e6f-4883-b656-bac82923382b",
           "title": "Tap Rewards",
