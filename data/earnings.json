@@ -134030,6 +134030,43 @@
         }
       ],
       "lastTapAt": 0
+    },
+    "my224j0q9fndufz5ed": {
+      "balance": 3500,
+      "todayDate": "2026-12-25",
+      "todayEarnings": 3500,
+      "tapPoints": 0,
+      "tapCount": 0,
+      "tapDailyPoints": 0,
+      "tapDailyEarnings": 0,
+      "videoEarnings": 3500,
+      "claimedVideos": [
+        "seyi-vibes",
+        "bigger-escapes"
+      ],
+      "processedEvents": [
+        "24b568a2-fef9-45b7-b688-6f825c23bd9e",
+        "c8c13c3d-4054-4182-9e2b-4ab9f8ffb440"
+      ],
+      "history": [
+        {
+          "id": "c8c13c3d-4054-4182-9e2b-4ab9f8ffb440",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Escapes",
+          "amount": 1750,
+          "date": "2026-12-25T05:10:13.169Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "24b568a2-fef9-45b7-b688-6f825c23bd9e",
+          "title": "Video Rewards",
+          "subtitle": "Seyi Vibes",
+          "amount": 1750,
+          "date": "2026-12-25T05:10:13.169Z",
+          "currency": "NGN"
+        }
+      ],
+      "lastTapAt": 0
     }
   }
 }
