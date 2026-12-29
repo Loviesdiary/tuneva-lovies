@@ -5073,13 +5073,13 @@
       "lastTapAt": 0
     },
     "mwyipglh26gzunqemr": {
-      "balance": 102000,
+      "balance": 104000,
       "todayDate": "2026-12-29",
-      "todayEarnings": 0,
-      "tapPoints": 332500,
-      "tapCount": 950,
-      "tapDailyPoints": 0,
-      "tapDailyEarnings": 0,
+      "todayEarnings": 2000,
+      "tapPoints": 339500,
+      "tapCount": 970,
+      "tapDailyPoints": 7000,
+      "tapDailyEarnings": 2000,
       "videoEarnings": 7000,
       "claimedVideos": [
         "seyi-vibes",
@@ -6041,9 +6041,189 @@
         "0760e93a-429f-43db-a45f-221ecbafe2f4",
         "4355d9cc-1832-45f6-8996-2df406fd21a6",
         "0e851fa7-db1b-4ace-aeb9-d7d987ab474e",
-        "2f713f78-6f4f-4d25-ac4c-14b36e813132"
+        "2f713f78-6f4f-4d25-ac4c-14b36e813132",
+        "7fe643ad-5c69-44e8-a201-fba0572fa553",
+        "480c2f8a-bc88-4792-8670-0a519946798b",
+        "eeb8d638-aca9-4bd2-82c6-1cee2f514144",
+        "c3cca109-c09f-45a9-859b-990b4f2d0576",
+        "470e9c2e-ac3a-4544-8698-57701ede9492",
+        "1fe33a65-3164-448a-adf8-6a6945429a7e",
+        "9ce4c2f7-444e-425f-bd7c-fbda1af8c5eb",
+        "c316b278-0350-4783-bc6a-98308381a895",
+        "e0bcb7b2-93d2-4cf9-908e-0ee8011a741d",
+        "6737de3f-b981-4fd6-b534-2ff656b3eb15",
+        "31fbe733-e8af-4fa6-b5d2-dd35539e3a01",
+        "0a578e88-80a3-4b55-a04a-c96519d96f41",
+        "7c3b358b-e075-48aa-9e21-e91bf1643ab0",
+        "9ea5aa47-23df-465f-9f6f-5ac0179f62c8",
+        "d898451b-1c15-414e-8c2e-551f66db7f5d",
+        "ab1143f4-1255-4808-9273-67ac6b343d39",
+        "509b112a-d483-46ba-bee6-fff8bc1a7865",
+        "53b1491f-096b-4b05-a37e-753b13ecfa4b",
+        "92d0d687-1188-4910-b30d-2e94a3c70804",
+        "a4c934d9-6b2b-4426-996e-750c2a60cbac"
       ],
       "history": [
+        {
+          "id": "a4c934d9-6b2b-4426-996e-750c2a60cbac",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "92d0d687-1188-4910-b30d-2e94a3c70804",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "53b1491f-096b-4b05-a37e-753b13ecfa4b",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "509b112a-d483-46ba-bee6-fff8bc1a7865",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "ab1143f4-1255-4808-9273-67ac6b343d39",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "d898451b-1c15-414e-8c2e-551f66db7f5d",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "9ea5aa47-23df-465f-9f6f-5ac0179f62c8",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "7c3b358b-e075-48aa-9e21-e91bf1643ab0",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "0a578e88-80a3-4b55-a04a-c96519d96f41",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.931Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "31fbe733-e8af-4fa6-b5d2-dd35539e3a01",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "6737de3f-b981-4fd6-b534-2ff656b3eb15",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "e0bcb7b2-93d2-4cf9-908e-0ee8011a741d",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "c316b278-0350-4783-bc6a-98308381a895",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "9ce4c2f7-444e-425f-bd7c-fbda1af8c5eb",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "1fe33a65-3164-448a-adf8-6a6945429a7e",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "470e9c2e-ac3a-4544-8698-57701ede9492",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "c3cca109-c09f-45a9-859b-990b4f2d0576",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "eeb8d638-aca9-4bd2-82c6-1cee2f514144",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "480c2f8a-bc88-4792-8670-0a519946798b",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "7fe643ad-5c69-44e8-a201-fba0572fa553",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-29T02:48:30.930Z",
+          "currency": "NGN"
+        },
         {
           "id": "2f713f78-6f4f-4d25-ac4c-14b36e813132",
           "title": "Tap Rewards",
@@ -9882,166 +10062,6 @@
           "subtitle": "Tap Tap",
           "amount": 100,
           "date": "2026-12-12T23:03:00.317Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "97ea4793-3640-49dc-a2bd-c750a7a73ac9",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "eada4199-6c65-4417-ac82-5aa1f97f5254",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "1c884b15-12e1-45ae-aa5f-f90c80a9aa7b",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "25e5e5a3-57d1-488f-a807-b15aac9e25ac",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "20eccbca-8242-4bce-af4d-67e638b3074a",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "b4db31c2-e344-40f9-8dec-c03cdd127308",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "4020d4c3-e589-4c63-a825-1cbcd877b0bb",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "304d5ae3-855e-4ea0-bcc9-1a3223d887ce",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "1176e9ef-cbf9-48b8-b997-faa737905540",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "2d6163db-e06d-4b9f-b8e1-08bddf5299c8",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:28.577Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "ed99009d-5fb1-4256-b87f-1f8975367268",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "3a3887a6-fcd4-44c3-8391-6cd7776c8c3c",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "a60b47b2-00ad-4c10-b175-846afcadbcb9",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "48245de6-5968-4b3e-9634-a9386dbd2de5",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "0abdf3bb-d579-4688-b522-28a78a0f8c94",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "0080d930-bd80-49a8-93d7-b9fce8a67981",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "09868ecc-8317-48a1-b14c-1f9eccb59378",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "29dda40b-97e9-4c0f-8a33-ff1bbfb082da",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.809Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "82ae8c8e-b921-4ef8-98c0-8a3af5619590",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.808Z",
-          "currency": "NGN"
-        },
-        {
-          "id": "760c4c25-2556-4ec3-a4dd-ed4160d40482",
-          "title": "Tap Rewards",
-          "subtitle": "Tap Tap",
-          "amount": 100,
-          "date": "2026-12-11T23:05:09.808Z",
           "currency": "NGN"
         }
       ],
